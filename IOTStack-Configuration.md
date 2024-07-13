@@ -54,8 +54,21 @@
     ````
     nano docker-compose.yml
     ````
-    The config yaml file should look like this: **[Link](
+    The config yaml file should look like this: **[Link](https://github.com/myvivarium/RPi-IoT/blob/2a471094a8ffc1d36e3948bc366b93bbafc1d9ab/IOTstack-config.txt)**
 
+9. `cd` into the IOTstack folder and start the IOTstack menu:
+    ````
+    cd IOTstack/
+    ./menu.sh
+    ````
+    Docker commands -> Start stack -> hit enter -> Go back -> Exit
+
+10. Let's create an influxdb database for the sensor data and then quit. We will send sensor data to this database in a later step.
+    ````
+    docker exec -it influxdb influx
+    > create DATABASE multisensors
+    quit
+    ````
     
 
 
