@@ -68,4 +68,7 @@
 > tigervncserver
 > ````
 
-12. Once you have remoted in, you can perform all management or maintenance on the Pi remotely. _Note: if the Pi's IP changes, use DuckDNS to identify the IP of the Pi. You can also ssh into the Pi if preferred._
+12. Once you have remoted in, you can perform all management or maintenance on the Pi remotely. 
+
+> [!NOTE]  
+> If the Pi's IP changes, use DuckDNS to identify the IP of the Pi. You can also ssh into the Pi if preferred.
