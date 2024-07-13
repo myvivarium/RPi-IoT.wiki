@@ -72,3 +72,5 @@
 
 > [!NOTE]  
 > If the Pi's IP changes, use DuckDNS to identify the IP of the Pi. You can also ssh into the Pi if preferred.
+
+Once the above steps are completed, you can proceed to **[IOTstack configuration](IOTstack-configuration)**
