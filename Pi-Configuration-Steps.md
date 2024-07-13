@@ -58,4 +58,7 @@
 
 11. Install TigerVNC on the computer you are trying to connect from: **[Link](https://tigervnc.org/)**. Once installed, start the application and enter the VNC server details (the machine you are connecting to - the Pi) as \<IP address of raspberry pi\>:5901 (making sure that the computer you are trying to connect from is also on the same network to which the Pi is connected)
 
+> [!IMPORTANT]  
+> The TigerVNC server has to be restarted using `tigervncserver` each time the Pi restarts
+
 12. Once you have remoted in, you can perform all management or maintenance on the Pi remotely. _Note: if the Pi's IP changes, use DuckDNS to identify the IP of the Pi. You can also ssh into the Pi if preferred._
