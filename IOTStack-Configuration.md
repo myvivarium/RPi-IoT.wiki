@@ -1,4 +1,5 @@
-Start the IOTStack Configuration **only after** all the [Pi configuration](wiki/Pi-Configuration-Steps) steps have been completed.
+> [!IMPORTANT]  
+> Start the IOTStack Configuration **only after** all the [Pi configuration](wiki/Pi-Configuration-Steps) steps have been completed.
 
 1. Once you have remoted into the Pi, open a terminal:
 
