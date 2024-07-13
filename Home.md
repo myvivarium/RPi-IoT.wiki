@@ -2,7 +2,7 @@ Welcome to the MyVivarium RPi-IoT wiki! Here you will find a detailed step-by-st
 
 ## Table of Contents
 - [Materials](wiki/Materials/)
-- [Pre-requirements](/wiki/Pre-requirements/)
+- [Pre-requirements](wiki/Pre-requirements/)
 - [Pi Configuration Steps](#pi configuration steps)
 - [Usage](#usage)
 - [Contributing](#contributing)
