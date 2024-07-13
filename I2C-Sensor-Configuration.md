@@ -27,7 +27,7 @@ sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED
     ````
     i2cdetect -y 1
     ````
-    If all sensors are detected, it should look like this:
+    If all sensors are detected, it should look like this (with addresses 10, 29, and 44 responding):
 
     ![](https://github.com/myvivarium/RPi-IoT/blob/abe74c9647844f3346e8cee224de81132ed4b795/images/i2c-detect.png)
 
