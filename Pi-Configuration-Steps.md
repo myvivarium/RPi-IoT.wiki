@@ -4,9 +4,11 @@
 
 ![](https://github.com/myvivarium/RPi-IoT/blob/897bbc5b89bfdca452b67b434f6a7ec601beba4a/images/Pi-imaging.gif)
 
-3. Insert the SD card into the Pi and boot up the Pi.
+3. Make sure you have a monitor, keyboard, and a mouse connected to the Pi. Insert the SD card into the Pi and power it up.
 
 4. During initial setup, make sure the Pi has the username 'pi'
+
+**NOTE: Step #5 below is for using TigerVNC to remote into the Pi so a monitor connection is not always required**
 
 5. Open a terminal:
     ````
@@ -19,4 +21,40 @@
     ````
     sudo apt update && sudo apt upgrade
     sudo apt install tigervnc-standalone-server
+    sudo nano /etc/tigervnc/vncserver-config-mandatory
     ```` 
+    Change the config to:
+    ````
+    # $localhost should the TigerVNC server only listen on localhost for
+    #            incoming VNC connections
+    #
+    # $localhost = "yes";
+    $localhost = "no";
+    ````
+    Hit Ctrl+x and y to save
+
+7. Set a password to access the tigervnc session
+    ````
+    sudo tigervncpasswd
+    ````
+    Type `n` when it asks for the `viewer-only password`
+
+8. Now open raspi-config
+    ````
+    sudo raspi-config
+    ````
+    Advanced options -> Wayland -> Change to X11 -> \<OK\> -> \<finish\> and reboot
+
+9. Open terminal and initiate the tigervnc server
+    ````
+    tigervncserver
+    ````
+    You should see tigervnc server details
+
+10. Open and browser and start a free DuckDNS account **\[[Link](https://www.duckdns.org)\]** or login to an existing one. Add the Pi's IP address to a unique sub-domain. Make a note of the Pi's IP. A DuckDNS especially comes in handy if the Pi gets assigned a new IP address upon restart.
+
+<img src="https://github.com/myvivarium/RPi-IoT/blob/397e18b57386b4356e00cfed8d320a2c552830e2/images/DuckDNS.png" width="800">
+
+11. Install TigerVNC on the computer you are trying to connect from: **[Link](https://tigervnc.org/)**. Once installed, start the application and enter the VNC server details (the machine you are connecting to - the Pi) as \<IP address of raspberry pi\>:5901 (making sure that the computer you are trying to connect from is also on the same network to which the Pi is connected)
+
+12. Once you have remoted in, you need not have the monitor connection to the Pi to perform management or maintenance. _Note: if the Pi's IP changes, use DuckDNS to identify the IP of the Pi. You can also ssh into the Pi if preferred._
