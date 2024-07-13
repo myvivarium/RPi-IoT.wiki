@@ -8,7 +8,8 @@
 
 4. During initial setup, make sure the Pi has the username 'pi'
 
-**NOTE: Step #5 below is for using TigerVNC to remote into the Pi so a monitor connection is not always required**
+> [!NOTE]  
+> Steps 5-11 below is for using TigerVNC to remote into the Pi so a monitor connection is not always required
 
 5. Open a terminal:
     ````
