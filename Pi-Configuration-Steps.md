@@ -54,7 +54,7 @@
 
 10. Open and browser and start a free DuckDNS account **\[[Link](https://www.duckdns.org)\]** or login to an existing one. Add the Pi's IP address to a unique sub-domain. Make a note of the Pi's IP. A DuckDNS especially comes in handy if the Pi gets assigned a new IP address upon restart.
 
-<img src="https://github.com/myvivarium/RPi-IoT/blob/397e18b57386b4356e00cfed8d320a2c552830e2/images/DuckDNS.png" width="800">
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/397e18b57386b4356e00cfed8d320a2c552830e2/images/DuckDNS.png" width="800">
 
 11. Install TigerVNC on the computer you are trying to connect from: **[Link](https://tigervnc.org/)**. Once installed, start the application and enter the VNC server details (the machine you are connecting to - the Pi) as \<IP address of raspberry pi\>:5901 (making sure that the computer you are trying to connect from is also on the same network to which the Pi is connected)
 
