@@ -47,4 +47,9 @@
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/7e3ce786930c92429ea6d106249c4c17831e9cc9/images/Grafana-add-data-source-3.png" width="800">
 
-    Go to the menu dropdown (three tiny horizontal lines) on the left -> Dashboard -> Import Dashboard -> Copy and paste the contents of "MyVivarium-Grafana-Dashboard.txt" **\[[Link](https://github.com/myvivarium/RPi-IoT/blob/3b7bb15343f2f2a57d06eb8e16ad353a92fbe11d/MyVivarium-Grafana-Dashboard.txt)\]** into "Import via dashboard JSON model" box and click on "Load".
+    Go to the menu dropdown (three tiny horizontal lines) on the left -> Dashboard -> New -> Import Dashboard -> Copy and paste the contents of "MyVivarium-Grafana-Dashboard.txt" **\[[Link](https://github.com/myvivarium/RPi-IoT/blob/3b7bb15343f2f2a57d06eb8e16ad353a92fbe11d/MyVivarium-Grafana-Dashboard.txt)\]** into "Import via dashboard JSON model" box and click on "Load".
+
+    When the Dashboard has been created, click the three dots on the top right of each panel and change the data source to influxdb with the appropriate measurement and hit "Save". Provide a comment when prompted after saving.
+
+    Verify the sensors are working - example - try to block light entry to the illuminance sensor and notice any change in the readings
+
