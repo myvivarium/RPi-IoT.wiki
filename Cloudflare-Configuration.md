@@ -22,4 +22,6 @@
     Make a note of the tunnel ID and the location of the credentials json file
 
 6. Back to cloudflare on the browser, add a DNS Record on the domain where grafana will be accessed with type: CNAME, Name: choose any name, Content: \<tunnel id\>.cfargotunnel.com and then hit save:
-    https://github.com/myvivarium/RPi-IoT/blob/89d6cb31e7f2c895232fce897eefd7052d924004/images/Cloudflared-1.png
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/89d6cb31e7f2c895232fce897eefd7052d924004/images/Cloudflared-1.png" width="800">
+
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/89d6cb31e7f2c895232fce897eefd7052d924004/images/Cloudflared-2.png" width="800">
