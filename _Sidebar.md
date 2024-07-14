@@ -8,4 +8,4 @@
 ### [Service File Configuration](Service-File-Configuration)
 ### [Cloudflare Configuration](Cloudflare-Configuration)
 ### [Final Security Steps](Final-Security-Steps)
-### [Integration into MyVivarium](Integration-into-MyVivarium)
+### [Integration with MyVivarium](Integration-with-MyVivarium)
