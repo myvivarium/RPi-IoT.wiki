@@ -5,7 +5,7 @@ Welcome to the MyVivarium RPi-IoT wiki! Here you will find a detailed step-by-st
 - [Pre-requirements](wiki/Pre‐requirements)
 - [Pi Configuration Steps](wiki/Pi-Configuration-Steps)
 - [IOTstack Configuration](wiki/IOTstack-Configuration)
-- [I2C-Sensor-Configuration](wiki/I2C-Sensor-Configuration)
+- [I2C Sensor Configuration](wiki/I2C-Sensor-Configuration)
 - [InfluxDB and Grafana Configuration](wiki/InfluxDB-and-Grafana-Configuration)
 - [Service File Configuration](wiki/Service-File-Configuration)
 - [Cloudflare Configuration](wiki/Cloudflare-Configuration)
