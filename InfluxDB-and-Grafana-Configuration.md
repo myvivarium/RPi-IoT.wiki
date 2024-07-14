@@ -41,4 +41,8 @@
 
 6. Add your first datasource right from the home page links - select influxdb -> scroll down to "HTTP" and enter URL http://<ip-address-of-Pi>:8086
 
-<img src="https://github.com/myvivarium/RPi-IoT/blob/7e3ce786930c92429ea6d106249c4c17831e9cc9/images/Grafana-add-data-source-2.png" width="800">
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/7e3ce786930c92429ea6d106249c4c17831e9cc9/images/Grafana-add-data-source-2.png" width="800">
+
+    Scroll down to the bottom and make sure that the Database is "multisensors", HTTP method is "GET", Min time interval is "2", then click "Save & test". If everything is successful, you will get a "datasource is working. 4 measurements found" message.
+
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/7e3ce786930c92429ea6d106249c4c17831e9cc9/images/Grafana-add-data-source-3.png" width="800">
