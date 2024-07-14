@@ -45,6 +45,4 @@
 
     ![](https://github.com/myvivarium/RPi-IoT/blob/4fda7858d498397569ddf050159a4afe07c9a429/images/systemctl-status-influxdb-service-file.png)
 
-
-
- 
+Once the above steps are completed, you can proceed to **[Cloudflare Configuration](Cloudflare-Configuration)**
