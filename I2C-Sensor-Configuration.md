@@ -31,4 +31,4 @@ sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED
 
     ![](https://github.com/myvivarium/RPi-IoT/blob/abe74c9647844f3346e8cee224de81132ed4b795/images/i2c-detect.png)
 
-
+Once the above steps are completed, you can proceed to **[InfluxDB and Grafana Configuration](InfluxDB-and-Grafana-Configuration)**
