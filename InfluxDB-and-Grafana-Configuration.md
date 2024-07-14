@@ -53,3 +53,4 @@
 
     Verify the sensors are working - example - try to block light entry to the illuminance sensor and notice any change in the readings
 
+Once the above steps are completed, you can proceed to **[Service File Configuration](Service-File-Configuration)**
