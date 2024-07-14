@@ -14,3 +14,5 @@ Add Zerotrust policies for security - go to Zerotrust tab on cloudflare -> Acces
 <img src="https://github.com/myvivarium/RPi-IoT/blob/ea4c5f24c5c416611cfb68ae245ea39f3e40e37f/images/Cloudflared-12.png" width="800">  
 
 Now if you open a browser from anywhere and type in the domain linked to the tunnel - you will be taken to the main grafana page.
+
+Once the above steps are completed, you can proceed to **[Integration with MyVivarium](Integration-with-MyVivarium)**
