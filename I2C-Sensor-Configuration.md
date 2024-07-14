@@ -23,7 +23,7 @@ sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED
     sudo pip3 install adafruit-circuitpython-vl53l1x
     ````
 
-2. Let's check the i2c port to see if all three sensors are detected
+2. Let's check the I<sup>2</sup>C port to see if all three sensors are detected
     ````
     i2cdetect -y 1
     ````
