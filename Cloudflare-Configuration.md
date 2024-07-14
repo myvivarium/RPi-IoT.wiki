@@ -58,5 +58,29 @@
     ````
     cloudflared tunnel run <Tunnel name>
     ````
+    ![](https://github.com/myvivarium/RPi-IoT/blob/dd9c95de542b9a86e1a010b3199ac035e624ea1f/images/Cloudflared-5.png)
 
+10. In another terminal, in order to run the tunnel as a service
+    ````
+    sudo cloudflared --config /home/pi/.cloudflared/config.yml service install
+    ````
+    Output should be something like this:
+    ![](https://github.com/myvivarium/RPi-IoT/blob/43a963442e574385aeb559a7e2b456437f0dacb8/images/Cloudflared-6.png)
+    
+    ````
+    sudo systemctl start cloudflared
+    systemctl status cloudflared
+    ````
+
+    ![](https://github.com/myvivarium/RPi-IoT/blob/43a963442e574385aeb559a7e2b456437f0dacb8/images/Cloudflared-7.png)
+
+    Check if cloudflared runs as it should upon reboot:
+    ````
+    sudo shutdown -r now
+    ````
+    After reboot:
+    ````
+    systemctl status cloudflared
+    ````
+    You should see the same output as the screenshot above.
 
