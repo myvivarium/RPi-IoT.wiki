@@ -5,3 +5,5 @@ Pre-reqs for the MyVivarium Pi-IoT system include:
     - Can be obtained free-to-low-cost from any domain name registration service 
 - Free "Cloudflare for Teams" account: **[Link](https://dash.cloudflare.com/)** 
 - Free DuckDNS account: **[Link](https://www.duckdns.org/)** 
+
+Once the above steps are completed, you can proceed to **[Pi Configuration Steps](Pi-Configuration-Steps)**
