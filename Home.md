@@ -5,7 +5,7 @@ Welcome to the MyVivarium RPi-IoT wiki! Here you will find a detailed step-by-st
 - [Pre-requirements](wiki/Pre‐requirements)
 - [Pi Configuration Steps](wiki/Pi-Configuration-Steps)
 - [IOTstack Configuration](wiki/IOTstack-Configuration)
-- [Usage](#usage)
+
 - [Contributing](#contributing)
 - [License](#license)
 
