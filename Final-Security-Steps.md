@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Start the Final Security Steps **only after** all the [Cloudflare Configuration](Cloudflare-Configuration) steps have been completed.
+
 Add Zerotrust policies for security - go to Zerotrust tab on cloudflare -> Access -> Add an application -> Follow the screenshots below:
 
 <img src="https://github.com/myvivarium/RPi-IoT/blob/ea4c5f24c5c416611cfb68ae245ea39f3e40e37f/images/Cloudflared-8.png" width="800">
