@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> Start the Cloudflare Configuration **only after** all the [Service File Configuration](Service-File-Configuration) steps have been completed.
+
 1. Open a browser and add the domain you registered to access the sensor data to Cloudflare (See **[Pre-requirements](Pre-requirements)**)
 
 2. We will now install the arm64 version of Cloudflared on the Pi. Open a terminal:
