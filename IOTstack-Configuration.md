@@ -70,5 +70,4 @@
     quit
     ````
     
-
-
+Once the above steps are completed, you can proceed to **[I2C sensor configuration](I2C-sensor-configuration)**
