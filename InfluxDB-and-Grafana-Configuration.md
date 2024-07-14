@@ -26,11 +26,15 @@
     docker exec -it influxdb influx
     > USE multisensors
     > show measurements
-    > select * from illuminance
-    > quit
     ````
     You should begin seeing something like this:
 
     ![](https://github.com/myvivarium/RPi-IoT/blob/5bae7a27b73a079444f7a19b0628aca48a8771be/images/docker-exec-influxdb.png)
 
-5. 
+    ````
+    > select * from illuminance
+    > quit
+    ````
+5. Open a browser window and navigate to localhost:3000/login - username is admin and password is admin; change the password when prompted for security reasons. This is the local Grafana application running on the Pi.
+
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/1d12e60acf7aef07a684ca2f9c90225844560a9b/images/Grafana-welcome.png" width="800">
