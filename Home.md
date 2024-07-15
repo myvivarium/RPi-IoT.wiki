@@ -11,6 +11,5 @@ Welcome to the MyVivarium RPi-IoT wiki! Here you will find a detailed step-by-st
 - [Cloudflare Configuration](wiki/Cloudflare-Configuration)
 - [Final Security Steps](wiki/Final-Security-Steps)
 - [Integration with MyVivarium](wiki/Integration-with-MyVivarium)
-- [Contributing](#contributing)
 - [License](#license)
 
