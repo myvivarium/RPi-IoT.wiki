@@ -9,3 +9,4 @@
 ### [Cloudflare Configuration](Cloudflare-Configuration)
 ### [Final Security Steps](Final-Security-Steps)
 ### [Integration with MyVivarium](Integration-with-MyVivarium)
+### [Event Alert via Google Chat](Event-Alert-via-Google-Chat)
