@@ -96,10 +96,9 @@ So we will define **two separate alerts** based on these types of malfunction. N
     <img src="https://github.com/myvivarium/RPi-IoT/blob/2d4d82ffb3a31021253fa2193ab349538cb62b46/images/GChat-alert-18-1.png" width="800">
 
 > [!TIP]
-> Adjust your sensor threshold values, notification policies, and evaluation time interval based on your specific situation since this will vary across applications
+> Adjust your sensor threshold values, notification policies, and evaluation time interval based on your specific situation since this will vary across applications.
 
-
-    Add annotations for your alert:
+13. Add annotations for your alert:
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/ddfe79a33e19bc93bfb183176f8b0017338de2be/images/GChat-alert-19.png" width="800">
 
@@ -111,7 +110,7 @@ So we will define **two separate alerts** based on these types of malfunction. N
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/ddfe79a33e19bc93bfb183176f8b0017338de2be/images/GChat-alert-21.png" width="800">
 
-13. Next we will set the second alert rule for lights ON in a similar way:
+14. Next we will set the second alert rule for lights ON in a similar way:
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/ddfe79a33e19bc93bfb183176f8b0017338de2be/images/GChat-alert-22.png" width="800">
 
