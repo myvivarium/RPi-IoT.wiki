@@ -123,3 +123,6 @@ So we will define **two separate alerts** based on these types of malfunction. N
     <img src="https://github.com/myvivarium/RPi-IoT/blob/ddfe79a33e19bc93bfb183176f8b0017338de2be/images/GChat-alert-24.png" width="800">
 
 Give the system atleast 2 hours, and then it should be good to go! You may receive an alert prior to this - but not to worry. After a few hours, the alerts will only be sent based on your specific values provided. Keep in mind that this may have to be tweaked based on your specific application and need.
+
+Testing of RPi-IoT system's G-Chat alert for abnormal Illuminance values:
+![](https://github.com/myvivarium/RPi-IoT/blob/cd1cbba0bc05a313b97d57d876f53d0285ccf289/images/Event-Alert-GChat.gif)
