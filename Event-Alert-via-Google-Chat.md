@@ -98,6 +98,7 @@ So we will define **two separate alerts** based on these types of malfunction. N
 > [!TIP]
 > Adjust your sensor threshold values, notification policies, and evaluation time interval based on your specific situation since this will vary across applications
 
+
     Add annotations for your alert:
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/ddfe79a33e19bc93bfb183176f8b0017338de2be/images/GChat-alert-19.png" width="800">
