@@ -31,4 +31,7 @@ sudo rm /usr/lib/python3.11/EXTERNALLY-MANAGED
 
     ![](https://github.com/myvivarium/RPi-IoT/blob/abe74c9647844f3346e8cee224de81132ed4b795/images/i2c-detect.png)
 
+> [!TIP]
+> If you need to use more than one sensor with the same address, such as two SHT31 temperature and humidity sensors, then you will need to incorporate a [multiplexer](https://www.adafruit.com/product/5664)
+
 Once the above steps are completed, you can proceed to **[InfluxDB and Grafana Configuration](InfluxDB-and-Grafana-Configuration)**
