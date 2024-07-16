@@ -93,7 +93,7 @@ So we will define **two separate alerts** based on these types of malfunction. N
 
     Add the evaluation behavior i.e. at what time-interval you want the rule to be evaluated. In terms of illuminance we have set a time of 15 minutes with a pending period of 15 minutes. Which means that if the lights are OFF for >30 minutes, an alert will be sent:
 
-    <img src="https://github.com/myvivarium/RPi-IoT/blob/ddfe79a33e19bc93bfb183176f8b0017338de2be/images/GChat-alert-18-1.png" width="800">
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/2d4d82ffb3a31021253fa2193ab349538cb62b46/images/GChat-alert-18-1.png" width="800">
 
 > [!TIP]
 > Adjust your sensor threshold values, notification policies, and evaluation time interval based on your specific situation since this will vary across applications
