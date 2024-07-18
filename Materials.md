@@ -1,8 +1,8 @@
 ## Raspberry Pi-related
-- Raspberry Pi 4 Model B - 2 GB RAM (validated with the 2 GB RAM version, but 1 GB should also work)
-- 128 GB micro SD card
-- Raspberry Pi 4 case with fan, passive heat-sinks, and power supply
-- Micro HDMI to HDMI Cable, keyboard, mouse, monitor (only required for initial Pi configuration)
+- Raspberry Pi 4 Model B - 2 GB RAM (validated with the 2 GB RAM version, but 1 GB should also work): **[Link](https://www.adafruit.com/product/4292)**
+- 128 GB micro SD card: **[Link](https://www.amazon.com/dp/B07K83HSLF)**
+- Raspberry Pi 4 case with fan, passive heat-sinks, and power supply: **[Link](https://www.amazon.com/dp/B0963HHSWK)**
+- Micro HDMI to HDMI Cable, keyboard, mouse, monitor (only required for initial Pi configuration): **[Link](https://www.amazon.com/dp/B06WWQ7KLV)**
 
 ## I<sup>2</sup>C sensors
 - SHT30 Temperature And Humidity Sensor: **[Link](https://www.adafruit.com/product/5064)**
