@@ -1,6 +1,6 @@
 1. Connect the 128 GB micro SD card to a computer or laptop which you will use for initial install and Pi management
 
-2. Image the SD card with the Pi Imager, using the 64-bit OS
+2. Image the SD card with the Pi Imager, using the 64-bit Raspberry Pi Bookworm OS
 
 ![](https://github.com/myvivarium/RPi-IoT/blob/897bbc5b89bfdca452b67b434f6a7ec601beba4a/images/Pi-imaging.gif)
 
