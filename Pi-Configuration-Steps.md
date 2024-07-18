@@ -4,6 +4,9 @@
 
 ![](https://github.com/myvivarium/RPi-IoT/blob/897bbc5b89bfdca452b67b434f6a7ec601beba4a/images/Pi-imaging.gif)
 
+> [!NOTE]  
+> While any 64-bit OS may be installed on the Pi, we have successfully tested our system using the Raspberry Pi 64-bit Bookworm OS
+
 3. Make sure you have a monitor, keyboard, and a mouse connected to the Pi. Insert the SD card into the Pi and power it up.
 
 4. During initial setup, make sure the Pi has the username 'pi'
