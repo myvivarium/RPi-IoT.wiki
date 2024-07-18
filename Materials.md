@@ -13,3 +13,5 @@
 - STEMMA QT / Qwiic JST SH 4-pin Cable with Premium Female Sockets: **[Link](https://www.adafruit.com/product/4397)**
 - STEMMA QT / Qwiic JST SH 4-Pin Cable: **[Link](https://www.adafruit.com/product/5385)**
 - Female/Male Jumper Wires: **[Link](https://www.adafruit.com/product/1952)**
+
+<img src="https://github.com/myvivarium/RPi-IoT/blob/e1f036ccc824c4664ed936767dcf5f2a07213ad5/images/RPi-IoT-fritzing.webp" width="400">
