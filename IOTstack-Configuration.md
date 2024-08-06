@@ -7,8 +7,9 @@
     sudo apt install -y curl
     curl -fsSL https://raw.githubusercontent.com/SensorsIot/IOTstack/master/install.sh | bash
     ````
+    The Pi will automatically restart, so you will lose the remote connection. Select 'no' when prompted by the TigerVNC viewer application.
 
-2. The Pi would have restarted, so you will have to restart the TigerVNC server using `ssh` from your client laptop or computer
+2. Restart the TigerVNC server using `ssh` from your client laptop or computer
     ````
     ssh pi@<IP address of pi>
     ````
