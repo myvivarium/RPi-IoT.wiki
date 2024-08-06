@@ -9,7 +9,7 @@
 
 3. Make sure you have a monitor, keyboard, and a mouse connected to the Pi. Insert the SD card into the Pi and power it up.
 
-4. During initial setup, make sure the Pi has the username 'pi'
+4. During initial setup, make sure the Pi has the username 'pi' and set a password.
 
 > [!NOTE]  
 > Steps 5-11 below are for using TigerVNC to remote into the Pi so a monitor connection is not always required
