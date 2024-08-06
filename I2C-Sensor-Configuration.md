@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> Start the I<sup>2</sup>C Configuration **only after** all the [IOTstack configuration](IOTstack-Configuration) steps have been completed. Additionally, make sure the sensors have been connected to the Pi in the configuration shown in the [Materials](/Materials) section
+> Start the I<sup>2</sup>C Configuration **only after** all the [IOTstack configuration](IOTstack-Configuration) steps have been completed. Additionally, make sure the sensors have been connected to the Pi in the configuration shown in the [Materials](/wiki/Materials) section
 
 OPTIONAL: Before installing libraries for the sensors run the following to not recieve "error: externally-managed-environment" error:
 ````
