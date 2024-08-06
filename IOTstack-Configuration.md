@@ -76,7 +76,7 @@
     docker exec -it influxdb influx
     ````
     ````
-    > create DATABASE multisensors
+    create DATABASE multisensors
     ````
     ````
     quit
