@@ -59,7 +59,7 @@
 
     Hit Ctrl+x, then y, then enter
 
-9. `cd` into the IOTstack folder and start the IOTstack menu:
+9. If you're not already in it, `cd` into the IOTstack folder and start the IOTstack menu:
     ````
     cd IOTstack/
     ./menu.sh
