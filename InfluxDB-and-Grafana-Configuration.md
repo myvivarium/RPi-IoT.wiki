@@ -55,6 +55,8 @@
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/86382b23e25acd1e7024018a8bca7fbbc9882212/images/Dashboard-0.png" width="800">
 
+    Proceed to repeat the dashboard setup for each sensor.
+
     Verify the sensors are working - example - try to block light entry to the illuminance sensor and notice any change in the readings
 
 Once the above steps are completed, you can proceed to **[Service File Configuration](Service-File-Configuration)**
