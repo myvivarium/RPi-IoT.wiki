@@ -6,7 +6,7 @@
     sudo nano /lib/systemd/system/influxdb-multisensor.service
     ````
 
-2. Copy and paste the contents from `influxdb-multisensor.service` [found within the RPi-IoT folder or here: **[Link](multisensors/influxdb-multisensor.service)**] into the new service file making sure to check the `WorkingDirectory` and `ExecStart` file path locations match the location of the "multisensors" folder. It should look something like this:
+2. Copy and paste the contents from `influxdb-multisensor.service` [found within the RPi-IoT folder or here: **[Link](https://github.com/myvivarium/RPi-IoT/blob/d4d526bd75b87895a586dc5640113d5cd2b02652/multisensors/influxdb-multisensor.service)**] into the new service file making sure to check the `WorkingDirectory` and `ExecStart` file path locations match the location of the "multisensors" folder. It should look something like this:
     ````
     [Unit]
     Description=Vivarium Monitor
