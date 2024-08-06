@@ -55,7 +55,7 @@
     ````
     nano docker-compose.yml
     ````
-    The config yaml file should look like this: **[Link](https://github.com/myvivarium/RPi-IoT/blob/2a471094a8ffc1d36e3948bc366b93bbafc1d9ab/IOTstack-config.txt)**
+    The Grafana settings in particular need to modified. Modify the setting to match this example: **[Link](https://github.com/myvivarium/RPi-IoT/blob/2a471094a8ffc1d36e3948bc366b93bbafc1d9ab/IOTstack-config.txt)**
 
 9. `cd` into the IOTstack folder and start the IOTstack menu:
     ````
