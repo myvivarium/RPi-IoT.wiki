@@ -64,7 +64,7 @@
     cd IOTstack/
     ./menu.sh
     ````
-    Docker commands -> Start stack -> hit enter -> Go back -> Exit
+    Docker commands -> Start stack -> hit enter -> Wait for installation to finish -> Go back -> Exit
 
 10. Let's create an influxdb database for the sensor data and then quit. We will send sensor data to this database later.
     ````
