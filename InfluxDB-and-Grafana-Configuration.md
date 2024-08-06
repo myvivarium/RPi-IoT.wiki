@@ -53,6 +53,8 @@
 
     When the Dashboard has been created, click the three dots on the top right of each panel and change the data source to influxdb with the appropriate measurement and hit "Save". Provide a comment when prompted after saving.
 
+    <img src="https://github.com/myvivarium/RPi-IoT/blob/86382b23e25acd1e7024018a8bca7fbbc9882212/images/Dashboard-0.png" width="800">
+
     Verify the sensors are working - example - try to block light entry to the illuminance sensor and notice any change in the readings
 
 Once the above steps are completed, you can proceed to **[Service File Configuration](Service-File-Configuration)**
