@@ -49,6 +49,7 @@
          TOKEN: <Your DuckDNS TOKEN>
          SUBDOMAINS: <Your DuckDNS domain>
     ````
+    Hit Ctrl+x, then y, then enter
 
 8. Now modify the IOTstack config yaml file: 
     ````
