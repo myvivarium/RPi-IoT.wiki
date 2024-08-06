@@ -18,8 +18,7 @@
     ````
     sudo raspi-config
     ````
-    - Select Display options -> VNC resolution -> 1280X720
-    - Select Interface options -> SSH -> enable; VNC -> enable; I2C -> enable
+    Select Interface options -> SSH -> enable; VNC -> enable; I2C -> enable
 
 6. Go back to the terminal:
     ````
