@@ -57,6 +57,8 @@
     ````
     The Grafana settings in particular need to modified. Modify the setting to match this example: **[Link](https://github.com/myvivarium/RPi-IoT/blob/2a471094a8ffc1d36e3948bc366b93bbafc1d9ab/IOTstack-config.txt)**
 
+    Hit Ctrl+x, then y, then enter
+
 9. `cd` into the IOTstack folder and start the IOTstack menu:
     ````
     cd IOTstack/
