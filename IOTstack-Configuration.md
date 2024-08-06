@@ -66,6 +66,11 @@
     ````
     Docker commands -> Start stack -> hit enter -> Wait for stack to complete a few installation steps -> Go back -> Exit
 
+    Verify the docker containers are running:
+    ````
+    docker ps
+    ````
+
 10. Let's create an influxdb database for the sensor data and then quit. We will send sensor data to this database later.
     ````
     docker exec -it influxdb influx
