@@ -15,7 +15,7 @@
     ````
     python influxdb-multisensor.py
     ````
-    You should begin to start seeing readings from the sensors like this:
+    You should begin to start seeing readings every minute from the sensors like this:
     
     ![](https://github.com/myvivarium/RPi-IoT/blob/5bae7a27b73a079444f7a19b0628aca48a8771be/images/python-influxdb-multisensor.png)
 
