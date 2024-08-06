@@ -35,7 +35,7 @@
     # $localhost = "yes";
     $localhost = "no";
     ````
-    Hit Ctrl+x and y to save
+    Hit Ctrl+x, then y, then hit enter to save
 
 7. Set a password to access the tigervnc session
     ````
