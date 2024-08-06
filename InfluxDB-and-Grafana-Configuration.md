@@ -1,7 +1,8 @@
 > [!IMPORTANT]  
-> Start the InfluxDB and Grafana Configuration **only after** all the [I2C Sensor Configuration](I2C-Sensor-Configuration) steps have been completed.
+> 1. Start the InfluxDB and Grafana Configuration **only after** all the [I2C Sensor Configuration](I2C-Sensor-Configuration) steps have been completed.
+> 2. Make sure you type `cd` and hit enter to go to the home folder before the following steps
 
-1. Making sure you are in the home folder by just typing `cd` and enter. Then clone the MyVivarium RPi-IoT repository:
+1. Clone the MyVivarium RPi-IoT repository **into the home folder**:
     ````
     git clone https://github.com/myvivarium/RPi-IoT.git
     ````
