@@ -40,7 +40,7 @@
     ````
     nano docker-compose.override.yml
     ````
-    Modify the file as seen below
+    Paste the content below into the window adding the necessary details:
     ````
     version: '3.6'
     services:
