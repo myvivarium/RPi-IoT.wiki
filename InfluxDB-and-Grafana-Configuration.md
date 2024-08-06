@@ -24,8 +24,10 @@
 4. In a new terminal window we will check if the infludb database "multisensors" has readings being sent to it:
     ````
     docker exec -it influxdb influx
-    > USE multisensors
-    > show measurements
+    ````
+    ````
+    USE multisensors
+    show measurements
     ````
     You should begin seeing something like this:
 
