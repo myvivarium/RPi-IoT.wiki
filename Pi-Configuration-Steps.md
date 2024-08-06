@@ -27,7 +27,7 @@
     sudo apt install tigervnc-standalone-server
     sudo nano /etc/tigervnc/vncserver-config-mandatory
     ```` 
-    Change the config to:
+    Scroll to the `localhost` section and change the config to:
     ````
     # $localhost should the TigerVNC server only listen on localhost for
     #            incoming VNC connections
