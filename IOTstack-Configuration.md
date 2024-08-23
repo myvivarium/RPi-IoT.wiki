@@ -58,7 +58,7 @@
     ````
     nano docker-compose.yml
     ````
-    The Grafana settings in particular need to modified. Modify the setting to match this example: **[Link](https://github.com/myvivarium/RPi-IoT/blob/2a471094a8ffc1d36e3948bc366b93bbafc1d9ab/IOTstack-config.txt){:target="_blank"}**
+    The Grafana settings in particular need to modified. Modify the setting to match this example: **[Link](https://github.com/myvivarium/RPi-IoT/blob/2a471094a8ffc1d36e3948bc366b93bbafc1d9ab/IOTstack-config.txt){target="_blank"}**
 
     Hit Ctrl+x, then y, then enter
 
