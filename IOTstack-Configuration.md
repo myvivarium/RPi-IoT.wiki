@@ -15,6 +15,7 @@
     or, if you already have DuckDNS setup, then:
     ````
     ssh pi@<domain-of-pi>.duckdns.org
+    ````
     Enter authentication credentials, and then:
     ````
     tigervncserver
