@@ -42,7 +42,7 @@
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/1d12e60acf7aef07a684ca2f9c90225844560a9b/images/Grafana-welcome.png" width="800">
 
-6. Add your first datasource right from the home page links - select influxdb -> scroll down to "HTTP" and enter URL http://influxdb:8086
+6. Add your first datasource right from the home page links - select influxdb -> scroll down to "HTTP" and enter URL http<nolink>://influxdb:8086
 
     <img src="https://github.com/myvivarium/RPi-IoT/blob/5233c6c01ce98dcf361dd5116324532421dfc35f/images/Grafana-add-data-source-2-new.png" width="800">
 
