@@ -126,3 +126,8 @@ Give the system atleast 2 hours, and then it should be good to go! You may recei
 
 Testing of RPi-IoT system's G-Chat alert for abnormal Illuminance values:
 ![](https://github.com/myvivarium/RPi-IoT/blob/cd1cbba0bc05a313b97d57d876f53d0285ccf289/images/Event-Alert-GChat.gif)
+
+In order to get the "OPEN IN GRAFANA" link to work, the `docker-compose.yml` file inside the IOTstack folder should have the following added in the Grafana section:
+````
+GF_SERVER_ROOT_URL= https://your-specific-domain/
+````
